@@ -12,7 +12,7 @@ Cybersecurity, Policy, GRC & AI | Author | Speaker | Poet | INTJ-Architect | Mar
 
 ## Projects
 
-- **[Cyberlaw Portfolio](https://github.com/CypherKTS/cyberlaw-portfolio)** — Research reports on cybersecurity law, governance, risk, and compliance (GRC).
+- **[Cyberlaw Portfolio](https://github.com/CypherKTS/cyberlaw-portfolio)** — Research reports on cybersecurity law, governance, risk, and compliance (GRC). NIST, HIPAA, ISO 27001, PCI DSS. 
 - **[Google AI Professional Project Portfolio](https://github.com/CypherKTS/GoogleAI)** — Deployed Google's advanced AI suite (Gemini Apps, Workspace, AI Studio, and Deep Research) to build 20+ automated workflows, functional web apps via vibe coding, and data-driven analysis solutions.
 -  **[Cybersecurity/IT Projects](https://github.com/CypherKTS/Security-IT-Projects)** — Collection of security/IT projects, including a port scanner, security tools and pentesting.
 - **[Project Write-ups](https://github.com/CypherKTS/writeups)** — Briefs on competitions, CTFs, and projects using HackTheBox, TryHackMe, Schoolwork, and Homelabs. Includes experience with U.S. Department of Energy's CyberForce Competition and Atlantic Councils Cyber 9/12 Strategy Challenge, competing globally and placing in the **top 15** in both.

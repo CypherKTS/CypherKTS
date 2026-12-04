@@ -6,7 +6,7 @@ I’m Uzi, a cybersecurity major with a computer science minor. Certified in cyb
 ---------------------
 
 # Brief
-Cybersecurity, Policy, GRC & AI | Author | Speaker | Poet | INTJ-Architect | Martial Artist | Boxing | Lifelong Learner
+Cybersecurity, Policy, GRC & AI | Author | Speaker | Poet | INTJ-Architect | Martial Arts & Boxing | Lifelong Learner
 
 ---------------------
 
@@ -20,6 +20,8 @@ Cybersecurity, Policy, GRC & AI | Author | Speaker | Poet | INTJ-Architect | Mar
   - **[U.S. Department of Energy's CyberForce Competition](https://github.com/CypherKTS/writeups/tree/main/U.S.-DOE-CyberForce)** — Secured programmable logic controllers (PLCs) and OpenSUSE Linux web servers against active U.S. government Red Team operators, earning 14th place out of 92 teams nationwide.
   - **[NASA & Adler Planetarium Exoplanet Research](https://github.com/CypherKTS/NASA-Adler-Project)** — Collaboration project using data from Chicago **Adler Planetarium's** Doane Observatory PlaneWave CDK24 telescope and **NASA's Google Colab** Python data analysis environment to analyze real light transit data to detect, chart, graph, and present WTS-2b exoplanet data and lightcurves.
   - **[IT Project Manager, SparkMySport - AWS](https://github.com/CypherKTS/writeups/tree/main/SparkMySport)** — Worked with San Francisco-based startup **SparkMySport** as an **IT Project Manager / Event Technology** supporting multiple Chicagoland sporting events. Responsibilities included event technology coordination, RTMP stream-key configuration, AWS livestreaming, networking, AI/software solutions, marketing & business communications, and on-site technical troubleshooting.
+  - **[AI Database Vibe Coding Project](https://github.com/CypherKTS/writeups/tree/main/Database%20AI%20Vibecoding%20Project)** — Built in under 6 hours by directing a team of AI agents (Claude, ChatGPT, Gemini and Replit), this Flask and SQLite app manages student records, advisors, course enrollment and multi-group prerequisites, with the business rules enforced inside the database.
+
 - **[Cisco Networking Lab](https://github.com/CypherKTS/Networking-Configs)** — Configs from CCNA and CCNP level networking configurations on real Cisco hardware.
 - **[Python Code Projects](https://github.com/CypherKTS/Python-Projects)** — Explorations on Python fundamentals, automation, and libraries built in VS Code, IDLE, and Jupyter.
 - **[AI Ethics Website](https://sites.google.com/view/artificial-intelligence-khan/home)** — My website on what AI is, how it works, and the ethics of AI in the modern world.
